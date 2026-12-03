@@ -1,6 +1,6 @@
 # Chuks Jude Akpaka
 
-I’m a London-based platform and DevOps engineer. My professional background spans Azure infrastructure, cloud security and enterprise solution delivery. I use Kubernetes, Terraform and GitOps to build and operate cloud platforms.
+I’m a platform and DevOps engineer. My professional background spans Azure infrastructure, cloud security and enterprise solution delivery. I use Kubernetes, Terraform and GitOps to build and operate cloud platforms.
 
 ## Featured platform work
 
